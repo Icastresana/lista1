@@ -1,61 +1,127 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 12:30 Copa -  Sorteo 2ª Eliminatoria
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:15 Master Final -  Campo a través - Día 2
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:15 Master Final -  Campo a través - Día 2
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Final del Grand Prix ISU -  Programa corto parejas
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Final del Grand Prix ISU -  Programa corto parejas
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:40 Final del Grand Prix ISU -  Programa libre M
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:40 Final del Grand Prix ISU -  Programa libre M
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 14:00 Next Gen ATP Finals - Round Robin J. Kumstat - P. Basile
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Master Final -  Esprín (10km)
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Master Final -  Esprín (10km)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Shoot Out -  Día 3 - 2ª ronda
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Shoot Out -  Día 3 - 2ª ronda
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 15:30 Next Gen ATP Finals - Round Robin M. Kouame - R. Sakamoto
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:30 Master Final -  7,5km Compact
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:30 Master Final -  7,5km Compact
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:55 Master Final -  Trampolín largo por equipos
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:55 Master Final -  Trampolín largo por equipos
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Master Final -  1/4 Final Femenino - Premier Padel Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Master Final -  Prólogo
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 17:30 FIFA Copa Mundial Femenina -  Sorteo Brasil 2027
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 12:30 Copa -  Sorteo 2ª Eliminatoria
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 17:30 FIFA Copa Mundial Femenina -  Sorteo Brasil 2027
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 13:30 Copa -  España - Fiyi
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:30 Master Final -  1/4 Final Masculino - Premier Padel Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:55 Master Final -  Esprín por equipos
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:55 Master Final -  Esprín por equipos
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 Master Final -  Descenso - Día 1
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 Master Final -  Descenso - Día 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 1RFEF - Grupo 2 Rayo Majadahonda - Huesca
+acestream://6adb885bc4b91164c17bcf99375b68c41abe6ac1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 19:00 Asobal -  Recoletas At. Valladolid - Ademar León
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 19:00 The RSM Classic -  Jornada 4
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 19:00 Asobal -  Recoletas At. Valladolid - Ademar León
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 19:00 Asobal -  Recoletas At. Valladolid - Ademar León
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 19:00 Grant Thornton Invitational -  Jornada 1
 acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 19:00 The RSM Classic -  Jornada 4
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 19:00 Grant Thornton Invitational -  Jornada 1
 acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:00 Liga Fem -  Espanyol Femenino - Valencia Féminas
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:00 Liga Fem -  Espanyol Femenino - Valencia Féminas
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  AD Ceuta - UD Almería
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 19:30 Next Gen ATP Finals - Round Robin M. Landaluce - F. Cina
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  UD Almería - Albacete
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  AD Ceuta - UD Almería
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  UD Almería - Albacete
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  AD Ceuta - UD Almería
-acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Segunda -  AD Ceuta - UD Almería
-acestream://b6baa046075d82da300fc1b16de96067a8b9540e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Premier -  Monza - Fiorentina
-acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Premier -  Monza - Fiorentina
-acestream://b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://f43ef903dc750610978b47df47a0cb389413fe61
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Levante - Elche
-acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://ed81c333815247536edfcdb2755147e8c4144d62
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Brentford - Everton
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 01:30 NBA - Liga Regular Minnesota Timberwolves - Brooklyn Nets
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 01:30 NBA - Liga Regular Minnesota Timberwolves - Brooklyn Nets
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 02:15 NFL - Liga Regular Washington Commanders - Cincinnati Bengals
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:45 Euroliga - Liga Regular BC Partizan Beograd - Barça Basket
+acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Elche - Sevilla FC
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Elche - Sevilla FC
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Elche - Sevilla FC
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Elche - Sevilla FC
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 21:00 Next Gen ATP Finals - Round Robin D. Blanch - J. Schwaerzler
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 1RFEF - Grupo 2 Sant Andreu - Alcorcón
+acestream://6adb885bc4b91164c17bcf99375b68c41abe6ac1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 07:45 AfrAsia Bank Mauritius Open -  Dobles F - 2ª manga
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 07:45 AfrAsia Bank Mauritius Open -  Dobles F - 2ª manga
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 08:10 AfrAsia Bank Mauritius Open -  Dobles M - 2ª manga
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 08:10 AfrAsia Bank Mauritius Open -  Dobles M - 2ª manga
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 08:20 AfrAsia Bank Mauritius Open -  Trampolín largo - Día 2
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 08:20 AfrAsia Bank Mauritius Open -  Trampolín largo - Día 2
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:05 AfrAsia Bank Mauritius Open -  Trampolín largo - Día 2
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:05 AfrAsia Bank Mauritius Open -  Trampolín largo - Día 2
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:30 AfrAsia Bank Mauritius Open -  Jornada 3
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:30 AfrAsia Bank Mauritius Open -  Jornada 3
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:45 AfrAsia Bank Mauritius Open -  Eslalon gigante - 1ª manga
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 09:45 AfrAsia Bank Mauritius Open -  Eslalon gigante - 1ª manga
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
