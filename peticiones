@@ -169,6 +169,10 @@ http://127.0.0.1:6878/ace/getstream?id=ae4c7ebf22f8803b28c72a7ccd464199672fff58
 http://127.0.0.1:6878/ace/getstream?id=ea8e71ca4c755812bb753838a31f5357426f2876
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/AXN%20Movies.png" group-title="TDT" tvg-id="AXN Movies HD", AXN Movies Spain --> New Loop ...57c
 http://127.0.0.1:6878/ace/getstream?id=6b4acf7cab48967eccea5c3e89b1e945ceab457c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Baby%20TV.png" group-title="TDT" tvg-id="Baby TV", BABY TV Spain --> New Loop ...8fb
+http://127.0.0.1:6878/ace/getstream?id=d865b49d6ec5844e0bcf8e596ab90a7be8bb28fb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Be%20Mad.png" group-title="TDT" tvg-id="Be Mad", Be Mad TV --> New Loop ...7fe
+http://127.0.0.1:6878/ace/getstream?id=2e2848b7f0e7005b62dff7d0e91ac7ebf80427fe
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Boing.png" group-title="TDT" tvg-id="Boing", BOING Spain --> New Loop ...710
 http://127.0.0.1:6878/ace/getstream?id=04dc4964d2bddf41da7da028397ed2a3feeea710
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Comedy%20Central.png" group-title="TDT" tvg-id="Comedy Central HD", Comedy Central HD --> New Loop ...2d7
@@ -231,6 +235,8 @@ http://127.0.0.1:6878/ace/getstream?id=205cf36437bf4e0643398f62f212832d4b8e271f
 http://127.0.0.1:6878/ace/getstream?id=0364449064d322a1bc0f97d568452053810ef8bc
 #EXTINF:-1 tvg-logo="" group-title="Cine y documentales" tvg-id="", M+ Romance HD Spain --> New Loop ...d7a
 http://127.0.0.1:6878/ace/getstream?id=c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Navidad.png" group-title="Cine y documentales" tvg-id="M+ Navidad", M+ Terror HD Spain --> New Loop ...3ed
+http://127.0.0.1:6878/ace/getstream?id=b331dcd389eaf6d4af356245cc0a02a3c478d3ed
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Cine%20Espa%C3%B1ol.png" group-title="Cine y documentales" tvg-id="M+ Cine Español", Movistar Cine Español --> NEW ERA III ...eca
 http://127.0.0.1:6878/ace/getstream?id=f4e37b63fb042d90528585741a39851af543deca
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Comedia.png" group-title="Cine y documentales" tvg-id="M+ Comedia HD", Movistar Comedia --> NEW ERA III ...fcb
